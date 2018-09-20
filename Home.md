@@ -1,1 +1,18 @@
-Welcome to the jekyll-doc-theme wiki!
+## Showcase
+
+Here are a list of project that are using `jekyll-doc-theme`
+
+* http://teavm.org/
+* https://su2code.github.io/
+* https://launchany.github.io/mvd-template/
+* https://knowit.github.io/kubernetes-workshop/
+* https://rec.danmuji.org/
+* https://nethesis.github.io/icaro/
+* http://ai.cs.ucl.ac.uk/
+* http://tizonia.org
+* https://lakka-switch.github.io/documentation/
+* https://cs.anu.edu.au/cybersec/issisp2018/
+* http://www.channotation.org/
+* http://nemo.apache.org/
+* https://csuf-acm.github.io/
+* https://extemporelang.github.io/
