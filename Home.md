@@ -17,3 +17,5 @@ Here are a list of project that are using `jekyll-doc-theme`
 * https://csuf-acm.github.io/
 * https://extemporelang.github.io/
 * https://media-ed-online.github.io/intro-web-dev-2018spr/
+* https://midlevel.github.io/MLAPI/
+* https://pulp-platform.github.io/ariane/docs/home/
