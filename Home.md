@@ -19,3 +19,4 @@ Here are a list of project that are using `jekyll-doc-theme`
 * https://media-ed-online.github.io/intro-web-dev-2018spr/
 * https://midlevel.github.io/MLAPI/
 * https://pulp-platform.github.io/ariane/docs/home/
+* https://koopjs.github.io/
