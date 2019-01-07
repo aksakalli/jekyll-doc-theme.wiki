@@ -1,6 +1,6 @@
 ## Showcase
 
-Here is a list of project that are using `jekyll-doc-theme`
+Here is a list of projects that are using `jekyll-doc-theme`
 
 * http://teavm.org/
 * https://su2code.github.io/
