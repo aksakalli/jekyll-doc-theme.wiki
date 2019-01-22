@@ -22,4 +22,5 @@ Here is a list of projects that are using `jekyll-doc-theme`
 * https://koopjs.github.io/
 * https://developer.apiture.com/
 * https://contextmapper.github.io/
+* https://www.bruttin.com/CosmosDbExplorer/
 * 
