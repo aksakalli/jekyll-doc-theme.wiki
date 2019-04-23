@@ -34,4 +34,6 @@ Here is a list of projects that are using `jekyll-doc-theme`
 * https://lime.software/
 * https://weft.aka.farm
 * https://microros.github.io/
+* https://citystoriesucla.github.io/citystories-LA-docs
+* http://lessrt.org/
 * 
