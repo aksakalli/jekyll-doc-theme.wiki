@@ -36,4 +36,7 @@ Here is a list of projects that are using `jekyll-doc-theme`
 * https://microros.github.io/
 * https://citystoriesucla.github.io/citystories-LA-docs
 * http://lessrt.org/
+* http://kivik.io/
+* https://www.iot-kit.nl/
+* http://justindietz.com/
 * 
