@@ -39,4 +39,5 @@ Here is a list of projects that are using `jekyll-doc-theme`
 * http://kivik.io/
 * https://www.iot-kit.nl/
 * http://justindietz.com/
+* https://universalsplitscreen.github.io/
 * 
